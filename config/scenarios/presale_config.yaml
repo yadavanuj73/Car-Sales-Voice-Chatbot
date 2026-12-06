@@ -1,0 +1,39 @@
+# ==============================================================================
+# REFERENCE SCENARIO CONFIGURATION — OPTION A: PRESALE BOT (INACTIVE)
+# ==============================================================================
+# Retained to satisfy the official repository structure and configuration audit.
+# Active runtime scenario is strictly locked to Option B (sales_config.yaml).
+# ==============================================================================
+scenario_id: presale
+scenario_name: "Option A — Presale Bot (Lead Discovery)"
+active: false
+runtime_enabled: false
+allow_scenario_switching: false
+system_prompt_file: "config/prompts/presale_system_prompt.txt"
+
+languages:
+  default: "en"
+  supported:
+    - "en"
+    - "hi"
+
+scope:
+  allowed_topics:
+    - qualifying_questions
+    - company_size_discovery
+    - industry_discovery
+    - pain_point_discovery
+    - product_use_cases
+    - documentation_links
+    - meeting_scheduling
+  prohibited_topics:
+    - pricing_quotes
+    - discount_structures
+    - order_closing
+    - negative_competitor_commentary
+    - implementation_timeline_commitments
+    - contract_negotiation
+  redirections:
+    generic:
+      en: "I'd be happy to share general use cases or help connect you with our sales team for detailed discussions."
+      hi: "Main aapko product ke use cases bata sakta hoon ya aapki baat hamari sales team se karwa sakta hoon."

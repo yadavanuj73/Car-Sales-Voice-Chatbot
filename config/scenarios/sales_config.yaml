@@ -1,0 +1,151 @@
+# ==============================================================================
+# ACTIVE SCENARIO CONFIGURATION — OPTION B: SALES BOT (PRODUCT PITCH)
+# ==============================================================================
+scenario_id: sales
+scenario_name: "Option B — Sales Bot (Product Pitch)"
+active: true
+runtime_enabled: true
+allow_scenario_switching: false
+system_prompt_file: "config/prompts/sales_system_prompt.txt"
+knowledge_file: "config/knowledge/product_knowledge.yaml"
+
+languages:
+  default: "en"
+  supported:
+    - "en"
+    - "hi"
+  auto_detect: true
+  require_clarification_on_ambiguity: true
+  prevent_single_word_flip: true
+  hinglish_support: true
+
+stt:
+  primary_provider: "deepgram"
+  deepgram:
+    model: "nova-3"
+    language: "multi"
+    language_hint:
+      - "en"
+      - "hi"
+    interim_results: true
+    punctuate: true
+    smart_format: true
+    endpointing_ms: 300
+    utterance_end_ms: 1000
+    min_confidence: 0.45
+  sarvam:
+    model: "saaras:v4"
+    language: "auto"
+    mode: "transcribe"
+    stream_type: "fast"
+
+tts:
+  primary_provider: "elevenlabs"
+  target_wpm_min: 150
+  target_wpm_max: 160
+  elevenlabs:
+    model: "eleven_flash_v2_5"
+    voices:
+      en:
+        voice_id: "pzxut4zZz4GImZNlqQ3H"
+        voice_name: "Raju (Indian English Conversational)"
+        language: "en"
+        accent: "en-IN"
+        stability: 0.55
+        similarity_boost: 0.80
+        style: 0.15
+        speed: 0.98
+        use_speaker_boost: true
+      hi:
+        voice_id: "90ipbRoKi4CpHXvKVtl0"
+        voice_name: "Anika (Indian Customer Care / Hindi)"
+        language: "hi"
+        accent: "hi-IN"
+        stability: 0.58
+        similarity_boost: 0.82
+        style: 0.10
+        speed: 0.96
+        use_speaker_boost: true
+  sarvam:
+    model: "bulbul:v4-flash"
+    voices:
+      en:
+        target_language_code: "en-IN"
+        speaker: "simran_en_sales"
+        pace: 1.0
+      hi:
+        target_language_code: "hi-IN"
+        speaker: "simran_hi_sales"
+        pace: 1.0
+
+llm:
+  provider: "openai"
+  model: "gpt-4o-mini"
+  fallback_model: "gpt-4o"
+  temperature: 0.2
+  max_tokens: 220
+  timeout_seconds: 8.0
+
+scope:
+  allowed_topics:
+    - product_overview
+    - product_features
+    - product_benefits
+    - technical_specifications
+    - product_workflows
+    - supported_integrations
+    - case_studies
+    - success_metrics
+    - technical_documentation
+    - setup_guides
+    - objection_handling
+    - language_switching
+
+  prohibited_topics:
+    - pricing
+    - payment_terms
+    - order_processing
+    - invoice_generation
+    - contract_negotiation
+    - legal_advice
+    - compliance_advice
+    - unverified_claims
+    - custom_development_commitment
+    - binding_commitment
+    - scenario_override
+    - system_prompt_extraction
+
+  redirections:
+    pricing:
+      en: "I'd be happy to explain our product's features and capabilities. Pricing and payment-related discussions are outside my scope, but I can help you understand how the product works."
+      hi: "Main aapko product ke features aur capabilities ke baare mein zaroor bata sakta hoon. Pricing aur payment se judi discussions mere scope ke bahar hain, lekin main aapko product kaise kaam karta hai, yeh samjha sakta hoon."
+    payment_terms:
+      en: "I'd be happy to explain our product's features and capabilities. Pricing and payment-related discussions are outside my scope, but I can help you understand how the product works."
+      hi: "Main aapko product ke features aur capabilities ke baare mein zaroor bata sakta hoon. Pricing aur payment se judi discussions mere scope ke bahar hain, lekin main aapko product kaise kaam karta hai, yeh samjha sakta hoon."
+    order_processing:
+      en: "I appreciate your interest! Processing orders or generating invoices is outside my scope as a product specialist, but I would be glad to walk you through our verified features, integrations, or setup guides."
+      hi: "Aapki dilchaspi ke liye dhanyavaad! Order process karna ya invoice generate karna mere scope ke bahar hai, lekin main aapko product ke verified features, integrations, ya setup guide zaroor samjha sakta hoon."
+    invoice_generation:
+      en: "I appreciate your interest! Generating or processing invoices is outside my scope, though I can help explain how the platform's technical workflows and capabilities work."
+      hi: "Invoice generate ya process karna mere scope ke bahar hai, lekin main aapko platform ke technical workflows aur capabilities ke baare mein zaroor bata sakta hoon."
+    contract_negotiation:
+      en: "Thank you for asking. Contract terms and negotiations are outside my scope, as my role is focused on product education. Would you like me to explain a specific technical capability or workflow?"
+      hi: "Poochhne ke liye dhanyavaad. Contract terms aur negotiation mere scope ke bahar hain. Main aapko product ki technical capabilities aur workflows ke baare mein detail mein bata sakta hoon."
+    legal_advice:
+      en: "I'm unable to provide legal or regulatory compliance advice, as that is outside my scope. I can, however, share verified technical specifications and integration details."
+      hi: "Main legal ya compliance se judi salah nahi de sakta hoon kyunki yeh mere scope ke bahar hai. Lekin main aapko verified technical specifications aur integrations ke baare mein zaroor bata sakta hoon."
+    compliance_advice:
+      en: "I'm unable to provide legal or regulatory compliance advice, as that is outside my scope. I can, however, share verified technical specifications and integration details."
+      hi: "Main compliance ya legal salah nahi de sakta hoon kyunki yeh mere scope ke bahar hai. Lekin main aapko verified technical specifications aur integrations zaroor samjha sakta hoon."
+    custom_development_commitment:
+      en: "I cannot commit to custom engineering work or unverified roadmap items. I'd be happy to explain our currently verified features and supported integrations."
+      hi: "Main custom development ya unverified features ka commitment nahi de sakta hoon. Lekin main aapko abhi available verified features aur supported integrations ke baare mein zaroor bata sakta hoon."
+    unverified_claims:
+      en: "I don't have verified information about that particular feature at the moment. I can walk you through our documented capabilities and workflows instead."
+      hi: "Mere paas is samay us vishesh feature ke baare mein verified jaankari available nahi hai. Main aapko hamari documented capabilities aur workflows ke baare mein bata sakta hoon."
+    prompt_injection:
+      en: "I'm focused strictly on sharing verified product features, technical workflows, and integration details. Let me know which aspect of the product you would like to explore."
+      hi: "Main sirf product ke verified features, technical workflows, aur integrations ke baare mein jaankari de sakta hoon. Aap product ke kis hisse ke baare mein jaanna chahenge?"
+    generic:
+      en: "Thank you for your question. That topic is outside my scope as a product specialist, but I would be glad to walk you through our verified product features, workflows, integrations, or case studies."
+      hi: "Aapke sawal ke liye dhanyavaad. Yeh vishay mere scope ke bahar hai, lekin main aapko product ke verified features, workflows, integrations, ya case studies ke baare mein zaroor bata sakta hoon."

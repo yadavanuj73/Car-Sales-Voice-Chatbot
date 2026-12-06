@@ -1,0 +1,353 @@
+# ==============================================================================
+# CONTROLLED PRODUCT KNOWLEDGE REPOSITORY — CAR SALES BOT (CONFIGURABLE)
+# ==============================================================================
+# Verified Indian Automotive Showroom Knowledge Base (Renault India Showcase:
+# Kwid, Triber, Kiger) grounded in official manufacturer specifications.
+# Replace or point PRODUCT_KNOWLEDGE_PATH to any dealership catalog YAML without
+# modifying the voice pipeline.
+# ==============================================================================
+
+metadata:
+  schema_version: "2.0"
+  catalog_mode: "car_sales_verified_catalog"
+  last_verified_date: "2026-12-06"
+  notes: "Verified automotive product education catalog for Option B (Sales Bot). No pricing, discounts, EMI, or order booking claims permitted."
+
+product:
+  name: "Renault India Dealership Car Showcase"
+  tagline: "Verified product education for Renault Kwid, Renault Triber, and Renault Kiger"
+  category: "Passenger Automobiles (Hatchback, Modular 7-Seater, Compact SUV)"
+  status: "verified"
+  keywords: ["car", "cars", "vehicle", "vehicles", "showroom", "dealership", "renault", "models", "lineup", "overview", "gaadi", "gadi", "गाड़ी", "कार", "मॉडल"]
+  description_en: >
+    Our showroom product showcase features three verified Renault India passenger vehicles:
+    the Renault Kwid urban hatchback, the Renault Triber modular 7-seater family car,
+    and the Renault Kiger sporty compact SUV. I can walk you through verified specifications,
+    engine options, safety systems, infotainment features, and our showroom test-drive workflow.
+  description_hi: >
+    Hamare showroom showcase mein teen verified Renault India cars shamil hain: Renault Kwid
+    hatchback, Renault Triber 7-seater family car, aur Renault Kiger compact SUV. Main aapko
+    in cars ke verified features, engine specs, safety systems, aur test-drive workflow ke
+    baare mein detail mein bata sakta hoon.
+
+features:
+  - id: "feat_kwid_overview"
+    name: "Renault Kwid (1.0L SCe Urban Hatchback)"
+    status: "verified"
+    keywords: ["kwid", "kwid car", "renault kwid", "hatchback", "hatchback car", "1.0", "sce", "999cc", "mileage", "boot", "ground clearance", "amt", "manual", "क्विड", "माइलेज", "बूट"]
+    summary_en: >
+      The Renault Kwid is powered by a 999 cc 1.0-litre SCe 3-cylinder petrol engine producing
+      68 PS at 5,500 rpm and 91 Nm of torque at 4,250 rpm, paired with either a 5-speed Manual
+      or a 5-speed Easy-R AMT gearbox and BS6 Phase 2 E20 compliance. It offers an ARAI-certified
+      mileage of 21.46 to 22.3 kmpl, 184 mm unladen ground clearance, and 279 litres of boot
+      space expandable to 620 litres with rear seats folded.
+    summary_hi: >
+      Renault Kwid mein 999 cc ka 1.0-litre SCe 3-cylinder petrol engine milta hai jo 68 PS
+      power aur 91 Nm torque deta hai, aur 5-speed Manual ya 5-speed Easy-R AMT gearbox ke saath
+      aata hai. Iska ARAI mileage 21.46 se 22.3 kmpl tak hai, ground clearance 184 mm hai, aur
+      boot space 279 litres hai jo rear seat fold karne par 620 litres tak badh jata hai.
+    benefits:
+      - "184 mm ground clearance handles speed breakers and rough city roads easily"
+      - "Easy-R AMT transmission reduces driver fatigue in heavy urban traffic"
+      - "Up to 22.3 kmpl ARAI fuel efficiency for economical daily commuting"
+    technical_details: "999 cc 3-cyl petrol, 68 PS @ 5500 rpm, 91 Nm @ 4250 rpm, BS6 Phase 2 E20, 184 mm clearance, 279L/620L boot."
+
+  - id: "feat_kwid_safety"
+    name: "Renault Kwid Safety & Driver Assistance Package"
+    status: "verified"
+    keywords: ["kwid safety", "safety", "airbag", "airbags", "abs", "ebd", "esp", "traction control", "hill start", "parking camera", "sensors", "सेफ्टी", "एयरबैग", "सुरक्षा"]
+    summary_en: >
+      The Renault Kwid features up to 17 safety technologies, including dual front airbags
+      (and 6 airbags on top Climber trims), ABS with EBD and Brake Assist, Electronic Stability
+      Program (ESP), Traction Control System (TCS), Hill Start Assist on AMT variants,
+      3-point seatbelts for all seats, front and rear seatbelt reminders, speed-sensing auto
+      door locks, reverse parking sensors, and a rear camera with guidelines on higher trims.
+    summary_hi: >
+      Renault Kwid mein 17 safety features tak milte hain, jinmein dual front airbags (aur
+      top Climber trim mein 6 airbags), ABS with EBD, Electronic Stability Program (ESP),
+      Traction Control System (TCS), AMT variants mein Hill Start Assist, sabhi seats par
+      3-point seatbelts, reverse parking sensors aur camera shamil hain.
+    benefits:
+      - "ESP, TCS, and ABS+EBD improve braking stability on wet Indian roads"
+      - "Hill Start Assist prevents rollback on inclines in AMT variants"
+    technical_details: "Up to 6 airbags (Climber), ABS+EBD, ESP, TCS, HSA (AMT), 3-point seatbelts all rows."
+
+  - id: "feat_triber_overview"
+    name: "Renault Triber (Modular 7-Seater Family Car)"
+    status: "verified"
+    keywords: ["triber", "triber car", "renault triber", "7 seater", "seven seater", "family car", "modular", "easy fix", "boot space", "ac vents", "ट्राइबर", "परिवार"]
+    summary_en: >
+      The Renault Triber is a sub-4-meter modular 7-seater with over 100 seating combinations
+      and Easy Fix removable 3rd-row seats. Powered by a 999 cc 1.0-litre petrol engine with
+      5-speed Manual or Easy-R AMT, it delivers 182 mm ground clearance, dedicated 2nd and
+      3rd-row AC vents, and 84 litres of boot space in 7-seat mode expanding to 625 litres
+      in 5-seat configuration.
+    summary_hi: >
+      Renault Triber ek modular 7-seater family car hai jisme 100 se zyada seating combinations
+      aur removable 3rd-row Easy Fix seats milti hain. Ismein 999 cc petrol engine, Manual ya
+      Easy-R AMT gearbox, 182 mm ground clearance, teeno rows ke liye AC vents, aur 5-seater
+      mode mein 625 litres ka bada boot space milta hai.
+    benefits:
+      - "Convert effortlessly between 7-passenger family travel and 625L cargo space"
+      - "Dedicated rear AC vents keep 2nd and 3rd-row passengers cool in summer"
+    technical_details: "999 cc petrol, 40L tank, 182 mm clearance, 84L (7-seat) / 625L (5-seat) boot, dual/side airbags."
+
+  - id: "feat_kiger_overview"
+    name: "Renault Kiger (Compact SUV)"
+    status: "verified"
+    keywords: ["kiger", "kiger car", "kiger suv", "renault kiger", "suv", "compact suv", "turbo", "cvt", "x-tronic", "205 mm", "405", "काइगर", "एसयूवी"]
+    summary_en: >
+      The Renault Kiger is a sporty compact SUV offering 205 mm unladen ground clearance and
+      a 405-litre boot. It is available with 999 cc 1.0-litre Energy petrol and ~99 BHP
+      1.0-litre Turbo petrol engines paired with 5-speed Manual, Easy-R AMT, or X-TRONIC CVT
+      transmissions, alongside up to 6 airbags, ESP, TCS, Hill Start Assist, TPMS, automatic
+      climate control, and 29 litres of smart cabin storage.
+    summary_hi: >
+      Renault Kiger ek sporty compact SUV hai jisme 205 mm ground clearance aur 405 litres ka
+      boot space milta hai. Yeh 1.0-litre Energy petrol aur ~99 BHP 1.0-litre Turbo petrol
+      engine ke saath Manual, AMT, ya X-TRONIC CVT gearbox mein aati hai, jisme 6 airbags tak,
+      ESP, Hill Start Assist, TPMS aur automatic climate control jaise features hain.
+    benefits:
+      - "Segment-strong 205 mm ground clearance and 405L boot for highway touring"
+      - "Smooth X-TRONIC CVT turbo option for effortless highway and city overtaking"
+    technical_details: "999 cc Energy / Turbo (~99 BHP), MT/AMT/CVT, 40L tank, 205 mm clearance, 405L boot, up to 6 airbags."
+
+  - id: "feat_connected_infotainment"
+    name: "Infotainment, Smartphone Replication & Cabin Tech"
+    status: "verified"
+    keywords: ["infotainment", "touchscreen", "apple carplay", "android auto", "wireless", "bluetooth", "digital cluster", "media", "screen", "टचस्क्रीन", "कारप्ले"]
+    summary_en: >
+      Equipped trims across the Kwid, Triber, and Kiger feature an 8-inch touchscreen
+      infotainment display supporting Apple CarPlay and Android Auto smartphone replication
+      (wireless on Kiger), Bluetooth hands-free calling, steering-mounted voice controls,
+      and digital instrument clusters.
+    summary_hi: >
+      Kwid, Triber, aur Kiger ke equipped variants mein 8-inch touchscreen infotainment system
+      milta hai jo Apple CarPlay aur Android Auto smartphone connectivity (Kiger mein wireless),
+      Bluetooth hands-free calling, aur digital instrument cluster support karta hai.
+    benefits:
+      - "Hands-free navigation, music, and calls keep eyes safely on the road"
+    technical_details: "8-inch MediaNAV touchscreen, Apple CarPlay / Android Auto, digital cluster."
+
+benefits:
+  - id: "benefit_indian_road_readiness"
+    name: "Built for Indian City & Highway Conditions"
+    status: "verified"
+    keywords: ["benefit", "advantage", "why buy", "indian roads", "potholes", "city driving", "highway", "value", "efficiency"]
+    summary_en: >
+      Across Kwid, Triber, and Kiger, high unladen ground clearance (182 mm to 205 mm),
+      E20-compliant petrol engines, Easy-R AMT / X-TRONIC CVT automatics, and standard active
+      safety electronics (ABS, EBD, ESP, TCS) provide confidence across crowded city streets,
+      monsoon puddles, and weekend highway trips.
+    summary_hi: >
+      Kwid, Triber, aur Kiger mein 182 mm se 205 mm tak ka high ground clearance, E20 compliant
+      petrol engines, AMT aur CVT automatic options, aur ESP/ABS jaise safety features milte
+      hain jo Indian city traffic aur highways dono ke liye behtar hain.
+
+technical_specifications:
+  - id: "spec_lineup_comparison"
+    topic: "Renault Kwid vs Triber vs Kiger Verified Specifications"
+    status: "verified"
+    keywords: ["spec", "specification", "specifications", "compare", "comparison", "engine", "power", "torque", "transmission", "dimension", "clearance", "boot", "इंजन", "तुलना"]
+    spec_en: >
+      Kwid offers a 999 cc 68 PS / 91 Nm petrol engine (MT/AMT), 21.46-22.3 kmpl ARAI mileage,
+      184 mm clearance, and 279L/620L boot. Triber adds modular 7-seat flexibility with 182 mm
+      clearance and 84L-625L boot. Kiger adds 205 mm clearance, 405L boot, and an optional
+      ~99 BHP 1.0L Turbo X-TRONIC CVT powertrain.
+    spec_hi: >
+      Kwid mein 999 cc 68 PS / 91 Nm engine (MT/AMT), 21.46-22.3 kmpl mileage, 184 mm
+      clearance aur 279L/620L boot hai. Triber mein modular 7-seat layout, 182 mm clearance
+      aur 625L 5-seater boot hai. Kiger mein 205 mm clearance, 405L boot aur ~99 BHP Turbo CVT option hai.
+    details:
+      kwid_engine: "999 cc 1.0L SCe Petrol (68 PS / 91 Nm), MT / Easy-R AMT"
+      kwid_clearance_boot: "184 mm clearance, 279L (620L folded) boot, 21.46-22.3 kmpl ARAI"
+      triber_clearance_boot: "182 mm clearance, 84L (7-seat) / 625L (5-seat) boot"
+      kiger_engine_boot: "999 cc Energy / ~99 BHP Turbo (MT / AMT / CVT), 205 mm clearance, 405L boot"
+
+supported_integrations:
+  - id: "int_digital_and_cabin"
+    name: "Smartphone, Cabin & Dealership Integrations"
+    status: "verified"
+    keywords: ["integrate", "integration", "integrations", "connect", "apple carplay", "android auto", "bluetooth", "calendar", "crm", "showroom", "app"]
+    summary_en: >
+      In-cabin technology integrates with Apple CarPlay, Android Auto, and Bluetooth voice
+      assistants. At the dealership backend, test-drive slot requests and service reminder
+      workflows integrate via REST webhooks and showroom calendar/CRM connectors.
+    summary_hi: >
+      Car ke andar Apple CarPlay, Android Auto aur Bluetooth hands-free integration milta hai,
+      jabki dealership level par test-drive scheduling aur service workflows calendar aur CRM
+      connectors ke zariye kaam karte hain.
+    auth_methods:
+      - "USB / Wireless Smartphone Pairing (Apple CarPlay & Android Auto)"
+      - "Bluetooth Hands-Free Profile"
+
+workflows:
+  - id: "wf_showroom_test_drive"
+    name: "End-to-End Showroom Consultation & Test-Drive Workflow"
+    status: "verified"
+    keywords: ["workflow", "work flow", "process", "how it works", "how buying works", "test drive", "steps", "step by step", "demonstrate", "demo", "showroom process", "वर्कफ़्लो", "प्रक्रिया", "कैसे काम"]
+    steps_en:
+      - "Step 1: Requirement Discovery — We understand your daily commute, city vs highway driving, and family seating needs."
+      - "Step 2: Model & Variant Education — We walk through verified specs, engine/gearbox choices (Manual, Easy-R AMT, or CVT), and safety features across Kwid, Triber, or Kiger."
+      - "Step 3: Cabin & Infotainment Walkthrough — We demonstrate the 8-inch touchscreen, Apple CarPlay/Android Auto, boot space, and seating ergonomics."
+      - "Step 4: Test-Drive Preparation — Bring a valid driving license to experience the vehicle on city roads, inclines, and speed breakers."
+      - "Step 5: Handover to Commercial Advisor — For pricing, finance, or booking formalities, our dealership sales executive takes over directly."
+    steps_hi:
+      - "Step 1: Zaroorat Samajhna — Hum aapke daily commute, city ya highway driving aur family seating ki zaroorat samajhte hain."
+      - "Step 2: Model Comparison — Hum Kwid, Triber, ya Kiger ke verified engine, gearbox (Manual, AMT, CVT), mileage aur safety features explain karte hain."
+      - "Step 3: Feature Walkthrough — Hum touchscreen infotainment, Apple CarPlay/Android Auto, ground clearance aur boot space dikhate hain."
+      - "Step 4: Test Drive — Valid driving license ke saath aap city roads par car ka real driving feel le sakte hain."
+      - "Step 5: Showroom Executive Handoff — Pricing, finance ya booking formalities ke liye hamare showroom executive aapki aage madad karte hain."
+
+  - id: "wf_delivery_inspection"
+    name: "Pre-Delivery Inspection (PDI) & Vehicle Handover Workflow"
+    status: "verified"
+    keywords: ["delivery", "pdi", "inspection", "handover", "checklist", "quality check", "डिलीवरी"]
+    steps_en:
+      - "Step 1: Mechanical & Exterior Check — Verify paint finish, tyres, fluid levels, and VIN match."
+      - "Step 2: Safety & Electronics Test — Confirm airbags indicator, ABS/ESP check lights, AC cooling, parking camera, and touchscreen pairing."
+      - "Step 3: Feature Orientation — Walk through Easy-R AMT or CVT operation, spare wheel/tool kit, and maintenance schedule."
+    steps_hi:
+      - "Step 1: Exterior aur Mechanical Check — Paint finish, tyres, fluids aur VIN verify kiye jate hain."
+      - "Step 2: Safety aur Electronics Check — Airbags indicator, ABS/ESP warning check, AC cooling, reverse camera aur touchscreen check hote hain."
+      - "Step 3: Feature Demo — Gearbox usage, spare wheel/toolkit aur service schedule samjhaya jata hai."
+
+  - id: "wf_language_switch"
+    name: "Mid-Conversation Language Switching Workflow"
+    status: "verified"
+    keywords: ["language switch workflow", "switch language", "change language", "hindi to english", "english to hindi", "bhasha"]
+    steps_en:
+      - "Step 1: Speak in Hindi or English or explicitly ask to switch languages."
+      - "Step 2: Your selected car model, entities, and conversation history stay preserved."
+      - "Step 3: Voice output switches seamlessly to Indian English or Hindi without restarting the greeting."
+    steps_hi:
+      - "Step 1: Hindi ya English mein bolein ya seedhe language switch karne ke liye kahein."
+      - "Step 2: Aapka selected car model aur pichhli baatcheet ka context waise hi safe rehta hai."
+      - "Step 3: Awaaz turant Indian English ya Hindi mein badal jati hai bina greeting dobara shuru kiye."
+
+case_studies:
+  - id: "cs_urban_commuter_kwid"
+    title: "Anonymized Daily City Commuter Deployment — Renault Kwid Easy-R AMT"
+    industry: "Urban Personal Mobility"
+    status: "verified"
+    anonymized: true
+    keywords: ["case study", "example", "story", "commuter", "city buyer", "kwid story", "उदाहरण", "केस स्टडी"]
+    summary_en: >
+      In a verified customer showcase for first-time urban commuters navigating dense traffic
+      and tall speed breakers, buyers selected the Renault Kwid Easy-R AMT for its compact
+      footprint, 184 mm ground clearance, 279-litre boot for daily errands, and effortless
+      clutch-free city driving.
+    summary_hi: >
+      Ek verified urban commuter customer showcase mein, bheed-bhaad wale city traffic aur
+      ooche speed breakers ke liye pehli baar car lene walon ne Renault Kwid Easy-R AMT ko
+      184 mm ground clearance, compact size aur clutch-free driving ki wajah se pasand kiya.
+    verified_outcomes:
+      - "Easy maneuvering and parking in tight urban lanes"
+      - "Smooth stop-and-go driving with 5-speed Easy-R AMT and Hill Start Assist"
+
+  - id: "cs_family_triber_kiger"
+    title: "Anonymized Multi-Generation Family & Highway Showcase — Triber & Kiger"
+    industry: "Family & Weekend Touring"
+    status: "verified"
+    anonymized: true
+    keywords: ["case study", "family", "highway", "triber story", "kiger story", "touring"]
+    summary_en: >
+      In a verified family mobility showcase, multi-generation households compared the Triber's
+      removable 3rd row and 625-litre 5-seat luggage capacity for weekend trips against the
+      Kiger's 205 mm ground clearance and 99 BHP Turbo CVT performance for highway cruising.
+    summary_hi: >
+      Ek verified family showcase mein, bade parivaron ne Triber ki removable 3rd row aur
+      625-litre boot space ko highway trips ke liye Kiger ki 205 mm ground clearance aur
+      Turbo CVT performance ke saath compare karke apni zaroorat ke hisab se chuna.
+    verified_outcomes:
+      - "Flexible seating for up to 7 passengers in Triber with dedicated rear AC vents"
+      - "Confident rough-road clearance (205 mm) and 405L luggage capacity in Kiger"
+
+success_metrics:
+  - id: "metric_verified_automotive"
+    metric_name: "Verified Automotive & Voice Assistant Benchmarks"
+    status: "verified"
+    keywords: ["metric", "metrics", "kpi", "benchmark", "accuracy", "latency", "performance", "mileage number", "rating", "मेट्रिक्स", "आंकड़े"]
+    value: "Kwid ARAI mileage 21.46-22.3 kmpl, 184-205 mm ground clearance across lineup, up to 6 airbags & ESP safety, <1.5s target voice latency"
+    context_en: >
+      Key verified benchmarks across our lineup include Kwid's ARAI fuel efficiency of 21.46
+      to 22.3 kmpl, 182 to 205 mm unladen ground clearance across Triber, Kwid, and Kiger,
+      up to 6 airbags and ESP safety coverage, and sub-1.5-second voice assistant response targets.
+    context_hi: >
+      Hamare lineup ke verified benchmarks mein Kwid ka 21.46 se 22.3 kmpl ARAI mileage,
+      182 se 205 mm ground clearance, 6 airbags aur ESP safety features, aur fast bilingual
+      voice response targets shamil hain.
+
+documentation_and_setup_guides:
+  - id: "doc_test_drive_and_pairing_guide"
+    title: "Test-Drive Preparation & Smartphone Pairing Setup Guide"
+    status: "verified"
+    keywords: ["setup", "guide", "documentation", "docs", "test drive guide", "pairing", "connect phone", "license", "checklist", "गाइड", "सेटअप"]
+    guide_en: >
+      To prepare for a showroom test drive, carry a valid driving license and share whether
+      you prefer Manual, Easy-R AMT, or Turbo CVT. Inside the cabin, pair your smartphone for
+      Apple CarPlay or Android Auto via the 8-inch touchscreen MediaNAV settings menu or USB
+      cable for instant maps and hands-free calls.
+    guide_hi: >
+      Showroom test drive ke liye apna valid driving license saath laayein aur batayein ki aap
+      Manual, Easy-R AMT, ya Turbo CVT chalana chahenge. Car ke andar 8-inch touchscreen
+      MediaNAV menu ya USB cable se Apple CarPlay ya Android Auto aasani se connect kar sakte hain.
+    prerequisites:
+      - "Valid driving license for test-drive verification"
+      - "Compatible Android or iOS smartphone for Android Auto / Apple CarPlay walkthrough"
+
+objection_handling:
+  - id: "obj_small_engine_power"
+    objection_theme: "Concern about 1.0L (999 cc) engine pickup with AC and passengers"
+    status: "verified"
+    keywords: ["underpowered", "weak", "pickup", "1.0", "small engine", "highway power", "ac load", "hill", "slow", "robotic", "delay"]
+    response_en: >
+      That is a very practical question. The 999 cc SCe engine in the Kwid delivers 68 PS and
+      91 Nm calibrated specifically for responsive low-end city acceleration and high efficiency,
+      while Hill Start Assist on AMT prevents rollback on slopes. If you want extra highway
+      punch, the Kiger offers a 1.0-litre Turbo petrol engine producing around 99 BHP with an
+      X-TRONIC CVT.
+    response_hi: >
+      Yeh bilkul sahi sawal hai. Kwid ka 999 cc SCe engine 68 PS aur 91 Nm torque deta hai jo
+      city traffic mein smooth pickup aur high mileage ke liye tuned hai, aur AMT mein Hill
+      Start Assist chadhaai par peeche ludhakne se rokta hai. Highway par zyada power ke liye
+      Kiger mein ~99 BHP ka 1.0L Turbo CVT option bhi available hai.
+
+  - id: "obj_safety_and_hallucination"
+    objection_theme: "Concern about hatchback safety features or AI accuracy"
+    status: "verified"
+    keywords: ["safe", "safety worry", "build", "crash", "hallucinate", "wrong", "trust", "accuracy", "reliable", "unverified"]
+    response_en: >
+      Safety is central across our lineup, offering ABS with EBD, Electronic Stability Program
+      (ESP), Traction Control, 3-point seatbelts for all passengers, and up to 6 airbags on top
+      trims. Additionally, as your AI specialist, every specification I share comes strictly from
+      our verified showroom catalog and passes an independent safety validator before speaking.
+    response_hi: >
+      Safety hamare har model mein priority hai—ABS with EBD, ESP, Traction Control, sabhi seats
+      ke liye 3-point seatbelts aur top variants mein 6 airbags tak milte hain. Saath hi main
+      sirf verified showroom catalog se hi jaankari deta hoon taaki koi galat claim na ho.
+
+  - id: "obj_ground_clearance_potholes"
+    objection_theme: "Concern about potholes, waterlogging, and tall speed breakers"
+    status: "verified"
+    keywords: ["pothole", "potholes", "speed breaker", "water", "monsoon", "scrape", "bottom", "lose context", "forget"]
+    response_en: >
+      Unlike low-slung hatchbacks, the Renault Kwid provides 184 mm of unladen ground clearance,
+      the Triber offers 182 mm, and the Kiger compact SUV offers 205 mm—helping clear tall
+      speed breakers and rough monsoon stretches cleanly.
+    response_hi: >
+      Aam hatchbacks ke mukable Renault Kwid mein 184 mm, Triber mein 182 mm, aur Kiger SUV
+      mein 205 mm ka high ground clearance milta hai, jo kharab sadkon aur ooche speed breakers
+      ko aasani se paar karta hai.
+
+unapproved_topics:
+  - id: "unapproved_ev_launch"
+    topic: "Unannounced Kwid EV / Electric Car India Launch Dates or Range Claims"
+    status: "unapproved"
+    keywords: ["kwid ev", "electric kwid", "ev launch date", "unannounced", "secret roadmap", "coming next year", "hydrogen car"]
+    reason: "Unannounced electric/future car launches and unverified range claims must not be promised."
+  - id: "unapproved_resale_or_mileage_guarantee"
+    topic: "Guaranteed Resale Value or Real-World Mileage Guarantees"
+    status: "unapproved"
+    keywords: ["guaranteed resale", "buyback guarantee", "guaranteed mileage", "guaranteed roi", "double resale"]
+    reason: "Real-world fuel economy varies by driving conditions and resale guarantees cannot be promised."

@@ -1,0 +1,33 @@
+# Environment & Secrets
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Logs & Runtime Artifacts
+logs/*.log
+logs/*.jsonl
+logs/*.json
+!logs/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

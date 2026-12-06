@@ -1,0 +1,37 @@
+# ==============================================================================
+# REFERENCE SCENARIO CONFIGURATION — OPTION C: MARKETING BOT (INACTIVE)
+# ==============================================================================
+# Retained to satisfy the official repository structure and configuration audit.
+# Active runtime scenario is strictly locked to Option B (sales_config.yaml).
+# ==============================================================================
+scenario_id: marketing
+scenario_name: "Option C — Marketing Bot (Lead Nurturing)"
+active: false
+runtime_enabled: false
+allow_scenario_switching: false
+system_prompt_file: "config/prompts/marketing_system_prompt.txt"
+
+languages:
+  default: "en"
+  supported:
+    - "en"
+    - "hi"
+
+scope:
+  allowed_topics:
+    - success_stories
+    - industry_trends
+    - educational_webinars
+    - training_resources
+    - lead_pain_points
+    - general_product_overview
+  prohibited_topics:
+    - specific_pricing
+    - personalized_recommendations_without_context
+    - binding_commitments
+    - confidential_client_info
+    - policy_override
+  redirections:
+    generic:
+      en: "I can share educational industry insights and verified case studies, and connect you with sales when you are ready."
+      hi: "Main aapko industry insights aur verified case studies share kar sakta hoon, aur jab aap chahein sales team se connect karwa sakta hoon."
