@@ -1,10 +1,7 @@
-# Car-Sales-Voice-Chatbot
-A real-time AI Car Sales Voice Assistant built with LiveKit, supporting English and Hindi conversations, automatic language switching, context retention, and knowledge-based car information retrieval. Includes scope validation, secure session management, error handling, conversation logging, analytics, and automated testing.
-# AI Car Sales Voice Assistant
+.# AI Car Sales Voice Assistant
 ### Real-Time Multilingual AI Voicebot Using LiveKit Agents
 
-**Developed by:** Anujkumar Yadav  
-**Selected Scenario:** Option B – Sales Bot / Product Pitch  
+**Developed by:** Anujkumar Yadav   
 **Primary Languages:** English and Hindi  
 **Technology:** Python, LiveKit Agents, FastAPI, Sarvam AI, Deepgram, OpenAI-compatible LLMs
 
